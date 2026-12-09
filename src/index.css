@@ -5,7 +5,7 @@
 :root {
   --background: hsl(0, 0%, 6%);
   --foreground: hsl(30, 12%, 94%);
-  --primary: hsl(8, 92%, 62%);
+  --primary: hsl(0, 88%, 58%);
   --primary-foreground: hsl(0, 0%, 6%);
   --muted-foreground: hsl(30, 4%, 58%);
   --border: hsl(0, 0%, 16%);
